@@ -33,3 +33,4 @@ All notable changes to this project are documented here.
 - Cut out the photo background so it sits on the card
 - Crop the photo cleanly at the card divider
 - Remove the faint gold glow behind the card
+- Add a hint that the number and name are editable
