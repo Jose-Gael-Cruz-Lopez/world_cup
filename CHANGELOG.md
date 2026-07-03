@@ -10,3 +10,4 @@ All notable changes to this project are documented here.
 - Make the tile grid cover the full viewport
 - Add a seamless infinite downward tile animation
 - Keep every tile column perfectly in sync
+- Add the Join the Wall sign-in screen
