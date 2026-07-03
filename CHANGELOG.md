@@ -35,3 +35,4 @@ All notable changes to this project are documented here.
 - Remove the faint gold glow behind the card
 - Add a hint that the number and name are editable
 - Enlarge and center the fan card
+- Add the camera screen with a rule-of-thirds grid
