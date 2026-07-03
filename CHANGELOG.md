@@ -15,3 +15,4 @@ All notable changes to this project are documented here.
 - Fit the JOIN THE WALL heading on one line
 - Use the neon wallpaper as the shared background
 - Style the WORLD WALL badge and progress bar in white
+- Make the sign-in buttons white
