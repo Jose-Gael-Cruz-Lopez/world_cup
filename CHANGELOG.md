@@ -20,3 +20,4 @@ All notable changes to this project are documented here.
 - Add the Who do you support nation picker
 - List all 48 qualified 2026 World Cup nations
 - Render real square flags via flag-icons
+- Add nation search and star-your-main selection
