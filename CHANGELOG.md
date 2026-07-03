@@ -11,3 +11,4 @@ All notable changes to this project are documented here.
 - Add a seamless infinite downward tile animation
 - Keep every tile column perfectly in sync
 - Add the Join the Wall sign-in screen
+- Use the Anton condensed font for headings
