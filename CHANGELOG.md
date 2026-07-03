@@ -25,3 +25,4 @@ All notable changes to this project are documented here.
 - Apply an all-white theme to the watching screen
 - Use custom stadium and couch icons
 - Add the You're in fan badge screen
+- Build the FUT-style card shape
