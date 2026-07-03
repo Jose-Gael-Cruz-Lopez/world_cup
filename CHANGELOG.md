@@ -29,3 +29,4 @@ All notable changes to this project are documented here.
 - Use the gold card foundation artwork
 - Make the badge rating number editable
 - Make the fan name editable
+- Add photo upload and take-a-photo for the badge
