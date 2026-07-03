@@ -16,3 +16,4 @@ All notable changes to this project are documented here.
 - Use the neon wallpaper as the shared background
 - Style the WORLD WALL badge and progress bar in white
 - Make the sign-in buttons white
+- Remove em dashes from the copy
