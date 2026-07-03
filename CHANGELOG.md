@@ -27,3 +27,4 @@ All notable changes to this project are documented here.
 - Add the You're in fan badge screen
 - Build the FUT-style card shape
 - Use the gold card foundation artwork
+- Make the badge rating number editable
