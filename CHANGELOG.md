@@ -32,3 +32,4 @@ All notable changes to this project are documented here.
 - Add photo upload and take-a-photo for the badge
 - Cut out the photo background so it sits on the card
 - Crop the photo cleanly at the card divider
+- Remove the faint gold glow behind the card
