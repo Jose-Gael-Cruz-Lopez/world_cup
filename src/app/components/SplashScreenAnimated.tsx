@@ -222,7 +222,7 @@ function S3() {
 }
 
 function S2() {
-  // S2 = angled strips at top-[841.35px] left-[651px] — slides RIGHT
+  // S2 = angled strips at top-[841.35px] left-[651px] - slides RIGHT
   const strips = [
     { color: "#E22304", times: [0, 0.1265, 0.2035, 1], xTimes: [0, 0.1263, 0.2035, 1] },
     { color: "#3C65FC", times: [0, 0.134,  0.211,  1], xTimes: [0, 0.1338, 0.211,  1] },
