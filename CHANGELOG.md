@@ -28,3 +28,4 @@ All notable changes to this project are documented here.
 - Build the FUT-style card shape
 - Use the gold card foundation artwork
 - Make the badge rating number editable
+- Make the fan name editable
