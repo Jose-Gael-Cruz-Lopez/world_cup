@@ -31,3 +31,4 @@ All notable changes to this project are documented here.
 - Make the fan name editable
 - Add photo upload and take-a-photo for the badge
 - Cut out the photo background so it sits on the card
+- Crop the photo cleanly at the card divider
