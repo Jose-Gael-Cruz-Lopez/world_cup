@@ -6,3 +6,4 @@ All notable changes to this project are documented here.
 - Initial release of the World Cup app
 - Remove the standalone onboarding screen
 - Remove the standalone onboarding screen
+- Add the animated tile wall as the entry screen
