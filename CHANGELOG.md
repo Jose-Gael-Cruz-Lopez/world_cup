@@ -13,3 +13,4 @@ All notable changes to this project are documented here.
 - Add the Join the Wall sign-in screen
 - Use the Anton condensed font for headings
 - Fit the JOIN THE WALL heading on one line
+- Use the neon wallpaper as the shared background
