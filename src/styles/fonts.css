@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@400;500&display=swap');
+
+/* Map Figma-generated font family names to the loaded Noto Sans Display */
+@font-face {
+  font-family: 'Noto_Sans:Display_Medium';
+  src: local('Noto Sans Display Medium'), local('NotoSansDisplay-Medium'), local('Noto Sans Display');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Noto_Sans:Display_Regular';
+  src: local('Noto Sans Display'), local('NotoSansDisplay-Regular'), local('Noto Sans Display Regular');
+  font-weight: 400;
+  font-style: normal;
+}
