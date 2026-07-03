@@ -9,3 +9,4 @@ All notable changes to this project are documented here.
 - Add the animated tile wall as the entry screen
 - Make the tile grid cover the full viewport
 - Add a seamless infinite downward tile animation
+- Keep every tile column perfectly in sync
