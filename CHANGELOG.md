@@ -18,3 +18,4 @@ All notable changes to this project are documented here.
 - Make the sign-in buttons white
 - Remove em dashes from the copy
 - Add the Who do you support nation picker
+- List all 48 qualified 2026 World Cup nations
