@@ -22,3 +22,4 @@ All notable changes to this project are documented here.
 - Render real square flags via flag-icons
 - Add nation search and star-your-main selection
 - Add the Where are you watching from screen
+- Apply an all-white theme to the watching screen
