@@ -17,3 +17,4 @@ All notable changes to this project are documented here.
 - Style the WORLD WALL badge and progress bar in white
 - Make the sign-in buttons white
 - Remove em dashes from the copy
+- Add the Who do you support nation picker
