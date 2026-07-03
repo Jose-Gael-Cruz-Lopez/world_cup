@@ -34,3 +34,4 @@ All notable changes to this project are documented here.
 - Crop the photo cleanly at the card divider
 - Remove the faint gold glow behind the card
 - Add a hint that the number and name are editable
+- Enlarge and center the fan card
