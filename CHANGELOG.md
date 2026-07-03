@@ -24,3 +24,4 @@ All notable changes to this project are documented here.
 - Add the Where are you watching from screen
 - Apply an all-white theme to the watching screen
 - Use custom stadium and couch icons
+- Add the You're in fan badge screen
