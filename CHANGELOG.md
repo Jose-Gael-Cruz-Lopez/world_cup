@@ -30,3 +30,4 @@ All notable changes to this project are documented here.
 - Make the badge rating number editable
 - Make the fan name editable
 - Add photo upload and take-a-photo for the badge
+- Cut out the photo background so it sits on the card
