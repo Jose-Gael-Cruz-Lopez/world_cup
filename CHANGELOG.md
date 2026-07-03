@@ -12,3 +12,4 @@ All notable changes to this project are documented here.
 - Keep every tile column perfectly in sync
 - Add the Join the Wall sign-in screen
 - Use the Anton condensed font for headings
+- Fit the JOIN THE WALL heading on one line
