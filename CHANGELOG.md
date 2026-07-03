@@ -26,3 +26,4 @@ All notable changes to this project are documented here.
 - Use custom stadium and couch icons
 - Add the You're in fan badge screen
 - Build the FUT-style card shape
+- Use the gold card foundation artwork
